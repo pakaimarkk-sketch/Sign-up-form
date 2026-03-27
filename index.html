@@ -22,43 +22,49 @@
         </div>
         <div class="containerForm">
             <div>Let's do this!</div>
-            <form method="get"></form>
+            <form method="get" id="formID">
             <div class="form">
                 <div class="formLabel">
                     <label for="user">FIRST NAME</label>
-                    <input class="input" type="text" name="first_name" id="first_name">                    
+                    <input placeholder="John" class="input" type="text" name="first_name" id="firstName">     
+                    <p id="firstNameError"></p>               
                 </div>
                 <div class="formLabel">                    
                     <label for="user">LAST NAME</label>
-                    <input class="input" type="text" name="last_name" id="first_name">                    
+                    <input placeholder="Doe" class="input" type="text" name="last_name" id="lastName">  
+                    <p id="lastNameError"></p>                  
                 </div>
             </div>
             <div class="form">
                 <div class="formLabel">
                     <label for="user">EMAIL</label>
                     <input placeholder="example@gmail.com" class="input" type="email" name="e-mail" id="e-mail">                    
+                    <p id="e-mailError"></p>
                 </div>
                 <div class="formLabel">  
                     <label for="user" >PHONE NUMBER</label>
-                    <input placeholder="06 12 345 67 89" class="input" type="number" name="phone" id="phone">   
+                    <input placeholder="06 12 345 67 89" class="input" type="text" name="phone" id="phone">   
+                    <p id="phoneError"></p>
                 </div>
             </div>
             <div class="form">
                 <div class="formLabel">    
                     <label for="user">PASSWORD</label>
                     <input class="input" type="password" name="password" id="password">    
+                    <p id="passwordError"></p>
                 </div>
                 <div class="formLabel">    
                     <label for="user">CONFIRM PASSWORD</label>                            
-                    <input class="input" type="password" name="passwordConfirm" id="passwordConfirm">
+                    <input class="input" type="password" name="passwordConfirm" id="confirmPassword">
+                    <p id="confirmPasswordError"></p>
             </div>
             </div>
         </div>
         <div class="confirmation"><button type="submit">Create Account</button></div>
-                </form>
+                </form> 
         <div class="confirmation">Already have an account? <a id="logInLink" href="http://example.org">Log In</a></div>
     </div>
 </div>
 </body>
-<script src="function.js"></script>
+<script defer src="function.js"></script>
 </html>
